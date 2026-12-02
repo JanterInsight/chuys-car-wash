@@ -1,0 +1,5 @@
+/* main.css — punto de entrada; importa el sistema en orden */
+@import url("./tokens.css");
+@import url("./base.css");
+@import url("./components.css");
+@import url("./sections.css");

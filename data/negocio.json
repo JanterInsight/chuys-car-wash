@@ -1,0 +1,97 @@
+{
+  "negocio": {
+    "nombre": "Chuy's Car Wash",
+    "personaACargo": "Pendiente de confirmar con el cliente",
+    "lema": "Interior & Exterior Detailing",
+    "tipo": "Lavado a presión y detallado móvil de autos",
+    "telefono": "+1 786-792-1773",
+    "telefonoE164": "537867921773",
+    "email": "Pendiente de confirmar con el cliente",
+    "direccion": {
+      "ciudad": "Miami",
+      "region": "FL",
+      "pais": "Estados Unidos",
+      "modalidad": "Servicio móvil — Miami, FL y áreas circundantes"
+    },
+    "horario": "Pendiente de confirmar con el cliente",
+    "diferenciadores": [
+      "Licencia & Seguro",
+      "Servicio móvil: vamos donde estés",
+      "Atención directa por DM, texto o llamada"
+    ],
+    "contacto": {
+      "llamada": "tel:+17867921773",
+      "whatsapp": "https://wa.me/537867921773",
+      "whatsappCatalogo": "https://wa.me/c/17867921773"
+    },
+    "redes": [
+      {
+        "nombre": "Instagram",
+        "url": "https://www.instagram.com/chuys.carwash_/"
+      },
+      {
+        "nombre": "Threads",
+        "url": "https://www.threads.net/@chuys.carwash_"
+      }
+    ],
+    "descripcion": "Lavado a presión (pressure washing) y detallado móvil de autos: interior y exterior. Servimos Miami, FL y áreas circundantes. Licencia & seguro. Agenda tu cita por DM, texto o llamada al (786) 792-1773."
+  },
+  "servicios": [
+    {
+      "id": "pressure-washing",
+      "icono": "spray",
+      "titulo": "Lavado a Presión",
+      "descripcion": "Limpieza profunda con equipo de presión para eliminar suciedad, sal y residuos difíciles."
+    },
+    {
+      "id": "interior-detailing",
+      "icono": "seat",
+      "titulo": "Detallado de Interior",
+      "descripcion": "Aspirado, limpieza de tapicería, plásticos y vidrios para un cabina como nueva."
+    },
+    {
+      "id": "exterior-detailing",
+      "icono": "car",
+      "titulo": "Detallado de Exterior",
+      "descripcion": "Lavado a mano, limpieza de llantas, rines y aplicación de protección para el brillo."
+    },
+    {
+      "id": "movil",
+      "icono": "truck",
+      "titulo": "Servicio Móvil",
+      "descripcion": "Vamos a tu domicilio u oficina en Miami y áreas circundantes. Tú no te mueves."
+    }
+  ],
+  "galeria": [
+    {
+      "id": "gal-1",
+      "ilustracion": "car-wash",
+      "alt": "Ilustración de auto en proceso de lavado con espuma y agua"
+    },
+    {
+      "id": "gal-2",
+      "ilustracion": "shine",
+      "alt": "Ilustración de carrocería brillante tras el detallado exterior"
+    },
+    {
+      "id": "gal-3",
+      "ilustracion": "interior",
+      "alt": "Ilustración de interior de auto aspirado y limpio"
+    },
+    {
+      "id": "gal-4",
+      "ilustracion": "wheel",
+      "alt": "Ilustración de llanta y rin relucientes tras la limpieza"
+    },
+    {
+      "id": "gal-5",
+      "ilustracion": "pressure",
+      "alt": "Ilustración de pistola de lavado a presión en acción"
+    },
+    {
+      "id": "gal-6",
+      "ilustracion": "mobile",
+      "alt": "Ilustración de unidad móvil de servicio llegando al domicilio"
+    }
+  ]
+}

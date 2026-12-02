@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jantercaza.github.io/chuys-car-wash/sitemap.xml
